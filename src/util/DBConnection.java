@@ -7,7 +7,7 @@ import java.sql.SQLException;
 public class DBConnection {
     private static final String URL      = "jdbc:oracle:thin:@localhost:1521:orcl";
     private static final String USER     = "system";
-    private static final String PASSWORD = "Sirsyedian#@31";
+    private static final String PASSWORD = "******";// use your database password in the inverted commas.
 
     private static Connection connection = null;
 
