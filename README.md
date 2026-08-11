@@ -5,6 +5,7 @@
 The Vehicle Service and Maintenance System is a desktop application developed using Java, JavaFX, and MySQL. The system is designed to help manage vehicle servicing operations efficiently by providing features for customer management, vehicle records, service tracking, invoicing, and user authentication.
 
 The application follows a structured software architecture with clear separation of responsibilities through dedicated packages for the user interface, business models, database access, session management, and utility functions.
+This application is mostly used for after sales services by vehicle authorized dealerships. Their is also a mission to add warranty claiming system. 
 
 ---
 
