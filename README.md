@@ -8,7 +8,7 @@ The application follows a structured software architecture with clear separation
 
 ---
 
-## Technologies Used
+## Technology stack Used
 
 * Java
 * JavaFX
